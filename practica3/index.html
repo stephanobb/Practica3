@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estado de cuenta - Tarjeta de crédito</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Sistema de estado de cuenta</h1>
+
+        <section id="registro">
+            <h2>Registrar nueva transacción</h2>
+            <form id="formTransaccion">
+                <label for="descripcion">Descripción:</label>
+                <input type="text" id="descripcion" required>
+                <label for="monto">Monto (₡):</label>
+                <input type="number" id="monto" step="0.01" min="0" required>
+                <button type="submit">Agregar transacción</button>
+            </form>
+        </section>
+
+        <section id="acciones">
+            <button id="btnGenerar">Generar estado de cuenta</button>
+            <button id="btnDescargar">Descargar archivo .txt</button>
+        </section>
+
+        <section id="resultado">
+            <h2>Estado de cuenta</h2>
+            <div id="estadoCuenta"></div>
+        </section>
+    </div>
+
+    
+    <script type="module" src="js/script.js"></script>
+</body>
+</html>
